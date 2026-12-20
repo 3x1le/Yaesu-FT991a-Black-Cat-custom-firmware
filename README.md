@@ -1,6 +1,6 @@
 # Black Cat v1.0 R4 · Yaesu FT-991A
 
-**English** · [Русский](README.ru.md)　|　[Display reference](docs/interface.md) · [Research](docs/research.md) · [Validation](docs/validation.md)
+**English** · [Русский](README.ru.md)　|　[Download and installation](#installation) · [Display reference](docs/interface.md) · [Research](docs/research.md) · [Validation](docs/validation.md)
 
 **An independent TFT interface by R3NB.** Black Cat gives the waterfall the full 320-pixel width of the display. Tap it to reclaim another 35 rows from the four bottom keys. The main frequency stays the same size.
 
@@ -15,7 +15,30 @@
 
 On a 320 × 240 display, every border competes with the signal for space. I wanted a cleaner interface and more waterfall history without shrinking the main frequency readout. Black Cat removes the heavy outlines around the meter and scope, replaces the solid VFO background with spaced gradient lines, and adds a choice of two ways to view the waterfall. The main VFO starts with modern FT-710-style digits. The original FT-991A digits are one tap away.
 
-The changes are confined to the **TFT display firmware**, based on AH067M V02-00. MAIN, DSP and C4FM were left unchanged. This publication contains technical documentation, screen captures and a photograph. Firmware binaries, updater tools and the research emulator are excluded.
+The changes are confined to the **TFT display firmware**, based on AH067M V02-00. MAIN, DSP and C4FM were left unchanged. This publication contains technical documentation, screen captures and a photograph. The Black Cat TFT image is included. Yaesu provides the updater. The research emulator remains private.
+
+## Installation
+
+**[Download Black Cat v1.0 R4 for the FT-991A](https://raw.githubusercontent.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/main/firmware/Black-Cat-v1.0-R4-TFT-V0200.bin)** · [View the BIN on GitHub](firmware/Black-Cat-v1.0-R4-TFT-V0200.bin)
+
+> [!CAUTION]
+> **FT-991A only. Do not use this file on the FT-991.** This is an unofficial replacement for the TFT image based on V02-00. Only one radio was tested. If the model, update mode or file is uncertain, stop before clicking **Update**.
+
+### Prepare Windows and the radio
+
+1. Save your settings and note the installed versions. From [Yaesu’s FT-991A downloads](https://www.yaesu.com/product-detail.aspx?CatName=HF+Transceivers%2FAmplifiers&Model=FT-991A), obtain **TFT Firmware Version 02-00** and the **Virtual COM Port Driver**. Read the [TFT chapter of the Yaesu upgrade manual](https://www.yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/FT-991A_Firmware_Ver_Up_Manual_ENG_1612-B.pdf#page=7) (pages 7–8). Yaesu describes its own images. The steps here use Black Cat as the selected TFT file.
+2. Install the USB driver before connecting the radio. Enable **.NET Framework 3.5** for TFW. Extract the Yaesu package and keep an untouched copy. Put a copy of **TFW.exe** and the downloaded **Black-Cat-v1.0-R4-TFT-V0200.bin** in a separate folder. Make sure the file is a BIN, not a saved web page. The updater is supplied by Yaesu.
+3. Close CAT, logging and digital-mode applications. Prevent the PC from sleeping. Ensure stable power throughout the update. With the radio off, follow the TFT chapter for cable and power preparation. It starts with DC and other cables disconnected, then the USB data cable connected to the PC. If power connections are unclear, stop and confirm them with Yaesu before proceeding.
+
+### Write the TFT image
+
+1. Hold **F (M-LIST) + BAND + MODE** and press and hold **POWER**. Check for the **red right-hand VFO-A bar** and a blank main screen. If the bar is green or the normal display appears, do not start the update.
+2. Run **TFW.exe**. In Windows Device Manager find the radio’s **Enhanced COM Port** and select that number in TFW. Do not select the Standard port.
+3. Click **FileSelect**, choose **Black-Cat-v1.0-R4-TFT-V0200.bin** and click **Open**. Check the full filename and port again. Click **Update once**.
+4. **Do not interrupt power, disconnect USB, close TFW or press any keys during the write.** The counter can change or the displayed transfer rate can drop to zero near the end. Wait for **TFT firmware update complete.** If TFW reports an error, record the message and consult the TFT troubleshooting instructions before retrying.
+5. After the success message, click **OK**, hold **POWER** to turn the radio off, click **End** in TFW and disconnect USB. Restore the normal connections with power off, then start the radio normally.
+
+Look for **Black Cat v1.0 R4** and **by R3NB** in the top-right corner of the YAESU splash. The label should disappear when the receiver screen opens. Check the main VFO font and the menu 115 waterfall toggle. No MAIN, DSP or C4FM update is part of this procedure.
 
 ## How much history fits on screen
 
