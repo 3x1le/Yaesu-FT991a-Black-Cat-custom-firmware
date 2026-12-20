@@ -1,0 +1,14 @@
+# Documentation and reviewed images only
+/*
+!/.gitignore
+!/README.md
+!/README.ru.md
+!/docs/
+!/media/
+!/screens/
+/docs/*
+!/docs/*.md
+/media/*
+!/media/ft-991a.png
+/screens/*
+!/screens/*.png
