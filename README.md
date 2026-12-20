@@ -114,3 +114,13 @@ The updater reported success for the final release. The transmitted data matched
 | [Validation record](docs/validation.md) | Checks before the first writes, outcomes, regressions and recovery limits |
 
 **Independent work.** R3NB carried out the reverse engineering and built the research emulator independently, without using implementations from other radio firmware or emulator repositories. The work drew on the original device images, local measurements, Ghidra and technical references from Yaesu and Renesas. The new digit shapes come from FT-710 display assets.
+
+## Support Black Cat
+
+I develop and test Black Cat on my own FT-991A. If the project has made your radio more enjoyable to use, you can leave a tip to help fund test equipment and further research into the display and waterfall.
+
+**Black Cat is free to download and use.** Tips are entirely optional. Sharing your experience with the firmware helps, too.
+
+**[Support Black Cat on Hipolink](https://hipolink.net/r3nb/tips)**
+
+73, R3NB
