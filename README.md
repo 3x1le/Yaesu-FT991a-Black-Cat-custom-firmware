@@ -126,7 +126,16 @@ Tap the **large frequency digits**. Tap again to restore the previous font. Both
 |---|---|
 | ![Angular main VFO digits](screens/combined-keys.png) | ![Original rounded digits after a tap](screens/classic.png) |
 
-The font, full-waterfall choice, height, WF REF and WF GRID are temporary. After a restart, the new font and keys return. If the radio supplies WATER FALL, the display starts in combined view.
+## Known issues and limitations
+
+- **A ghost spectrum trace can appear on the waterfall.** When you switch between the combined view and **F.WATER FALL**, a copy of the spectrum trace may remain on the waterfall. It scrolls down with the signal history until it disappears off the bottom of the screen.
+- **Black Cat settings reset after a power cycle.** The **MAIN** firmware handles saving the radio’s settings. Black Cat changes only the **TFT** display firmware, so the VFO font, **F.WATER FALL** selection, waterfall height, **WF REF** and **WF GRID** settings last only until you turn off the radio.
+
+On startup, the bottom keys reappear and the display uses the FT-710-style font. If menu 115 is set to **WATER FALL**, the spectrum appears above the waterfall.
+
+## Future plans
+
+I plan to add a display customisation menu with several S-meter styles, more colours and fonts for the main VFO digits, and a wider choice of backgrounds for the frequency readout.
 
 ## Checks before the first writes
 
