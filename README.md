@@ -4,9 +4,13 @@
 
 **Independent display firmware for the FT-991A by R3NB.** See up to **122 waterfall rows with the spectrum** or **151 rows without it** across the full width of the display. The main frequency stays the same size.
 
-![Physical FT-991A displaying the expanded waterfall](media/ft-991a.png)
+[![Watch the Black Cat waterfall demo on a Yaesu FT-991A](https://i.ytimg.com/vi/sX5F8vswQIk/maxresdefault.jpg)](https://www.youtube.com/watch?v=sX5F8vswQIk)
 
-*The author’s FT-991A running the earlier R4 release. The bottom keys are hidden and the tuning marker reaches the lower edge of the waterfall.*
+**[▶ Watch the demo on YouTube](https://www.youtube.com/watch?v=sX5F8vswQIk)** · English · 5:16
+
+The video shows Black Cat R5.2 on my FT-991A. The [download below](#installation) is R5.3.
+
+*English is my second language. Sorry if I stumble over a few words, and thanks for watching! 73, R3NB*
 
 > [!WARNING]
 > **Unofficial firmware. Install and use it entirely at your own risk.** Yaesu did not develop or endorse Black Cat. I took that same risk when I tested it on my own FT-991A. A failed update can leave the display unusable. USB recovery has not been demonstrated for a damaged TFT application. Repair may require opening the radio. — R3NB
