@@ -1,4 +1,4 @@
-# Documentation, reviewed images and one approved TFT image
+# Documentation, reviewed images and approved TFT images
 /*
 !/.gitignore
 !/README.md
@@ -15,3 +15,4 @@
 !/firmware/
 /firmware/*
 !/firmware/Black-Cat-v1.0-R4-TFT-V0200.bin
+!/firmware/Black-Cat-v1.0-R5.3-TFT-V0200.bin

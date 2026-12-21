@@ -1,15 +1,24 @@
-# Black Cat v1.0 R4 · Yaesu FT-991A
+# Black Cat v1.0 R5.3 · Yaesu FT-991A
 
 **English** · [Русский](README.ru.md)　|　[Download and installation](#installation) · [Display reference](docs/interface.md) · [Research](docs/research.md) · [Validation](docs/validation.md)
 
-**An independent TFT interface by R3NB.** Black Cat gives the waterfall the full 320-pixel width of the display. Tap it to reclaim another 35 rows from the four bottom keys. The main frequency stays the same size.
+**Independent display firmware for the FT-991A by R3NB.** See up to **122 waterfall rows with the spectrum** or **151 rows without it** across the full width of the display. The main frequency stays the same size.
 
 ![Physical FT-991A displaying the expanded waterfall](media/ft-991a.png)
 
-*Photograph of the author’s FT-991A. The bottom keys are hidden and the tuning marker reaches the lower edge of the waterfall.*
+*The author’s FT-991A running the earlier R4 release. The bottom keys are hidden and the tuning marker reaches the lower edge of the waterfall.*
 
 > [!WARNING]
 > **Unofficial firmware. Install and use it entirely at your own risk.** Yaesu did not develop or endorse Black Cat. I took that same risk when I tested it on my own FT-991A. A failed update can leave the display unusable. USB recovery has not been demonstrated for a damaged TFT application. Repair may require opening the radio. — R3NB
+
+## What’s new since R4
+
+- **Three waterfall heights.** Tap once to hide the bottom keys, again to use the S-meter area, and a third time to restore the normal view. In combined mode you can also tap the spectrum.
+- **WF REF and WF GRID controls.** Press and hold the waterfall to adjust the display level and colour saturation. History keeps scrolling behind the opaque control panel.
+- **RX and TX markers** follow the edges of the waterfall. In the largest view, arrows for off-screen frequencies move up with the top edge.
+
+> [!TIP]
+> **Does the waterfall fill with colour when you switch on the preamp?** The noise floor can rise along with the signals, making weak traces hard to pick out on the stock waterfall. Leave **WF GRID at 8**, select **WF REF** and tap **−** a step at a time until the background darkens and traces stand out. The preamp stays on.
 
 ## Why I built it
 
@@ -19,7 +28,9 @@ The changes are confined to the **TFT display firmware**, based on AH067M V02-00
 
 ## Installation
 
-**[Download Black Cat v1.0 R4 for the FT-991A](https://raw.githubusercontent.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/main/firmware/Black-Cat-v1.0-R4-TFT-V0200.bin)** · [View the BIN on GitHub](firmware/Black-Cat-v1.0-R4-TFT-V0200.bin)
+**[Download Black Cat v1.0 R5.3 for the FT-991A](https://raw.githubusercontent.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/main/firmware/Black-Cat-v1.0-R5.3-TFT-V0200.bin)** · [View the BIN on GitHub](firmware/Black-Cat-v1.0-R5.3-TFT-V0200.bin)
+
+Previous release · [Black Cat v1.0 R4](firmware/Black-Cat-v1.0-R4-TFT-V0200.bin)
 
 > [!CAUTION]
 > **FT-991A only. Do not use this file on the FT-991.** This is an unofficial replacement for the TFT image based on V02-00. Only one radio was tested. If the model, update mode or file is uncertain, stop before clicking **Update**.
@@ -27,36 +38,40 @@ The changes are confined to the **TFT display firmware**, based on AH067M V02-00
 ### Prepare Windows and the radio
 
 1. Save your settings and note the installed versions. From [Yaesu’s FT-991A downloads](https://www.yaesu.com/product-detail.aspx?CatName=HF+Transceivers%2FAmplifiers&Model=FT-991A), obtain **TFT Firmware Version 02-00** and the **Virtual COM Port Driver**. Read the [TFT chapter of the Yaesu upgrade manual](https://www.yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/FT-991A_Firmware_Ver_Up_Manual_ENG_1612-B.pdf#page=7) (pages 7–8). Yaesu describes its own images. The steps here use Black Cat as the selected TFT file.
-2. Install the USB driver before connecting the radio. Enable **.NET Framework 3.5** for TFW. Extract the Yaesu package and keep an untouched copy. Put a copy of **TFW.exe** and the downloaded **Black-Cat-v1.0-R4-TFT-V0200.bin** in a separate folder. Make sure the file is a BIN, not a saved web page. The updater is supplied by Yaesu.
+2. Install the USB driver before connecting the radio. Enable **.NET Framework 3.5** for TFW. Extract the Yaesu package and keep an untouched copy. Put a copy of **TFW.exe** and the downloaded **Black-Cat-v1.0-R5.3-TFT-V0200.bin** in a separate folder. Make sure the file is a BIN, not a saved web page. The updater is supplied by Yaesu.
 3. Close CAT, logging and digital-mode applications. Prevent the PC from sleeping. Ensure stable power throughout the update. With the radio off, follow the TFT chapter for cable and power preparation. It starts with DC and other cables disconnected, then the USB data cable connected to the PC. If power connections are unclear, stop and confirm them with Yaesu before proceeding.
 
 ### Write the TFT image
 
 1. Hold **F (M-LIST) + BAND + MODE** and press and hold **POWER**. Check for the **red right-hand VFO-A bar** and a blank main screen. If the bar is green or the normal display appears, do not start the update.
 2. Run **TFW.exe**. In Windows Device Manager find the radio’s **Enhanced COM Port** and select that number in TFW. Do not select the Standard port.
-3. Click **FileSelect**, choose **Black-Cat-v1.0-R4-TFT-V0200.bin** and click **Open**. Check the full filename and port again. Click **Update once**.
+3. Click **FileSelect**, choose **Black-Cat-v1.0-R5.3-TFT-V0200.bin** and click **Open**. Check the full filename and port again. Click **Update once**.
 4. **Do not interrupt power, disconnect USB, close TFW or press any keys during the write.** The counter can change or the displayed transfer rate can drop to zero near the end. Wait for **TFT firmware update complete.** If TFW reports an error, record the message and consult the TFT troubleshooting instructions before retrying.
 5. After the success message, click **OK**, hold **POWER** to turn the radio off, click **End** in TFW and disconnect USB. Restore the normal connections with power off, then start the radio normally.
 
-Look for **Black Cat v1.0 R4** and **by R3NB** in the top-right corner of the YAESU splash. The label should disappear when the receiver screen opens. Check the main VFO font and the menu 115 waterfall toggle. No MAIN, DSP or C4FM update is part of this procedure.
+**How to confirm installation.** At startup, the version **Black Cat v1.0 R5.3** and the author’s callsign **by R3NB** appear in the upper-right corner of the YAESU splash screen. Both disappear with the splash screen as the receiver display opens.
+
+Check the main VFO font and the menu 115 waterfall toggle. No MAIN, DSP or C4FM update is part of this procedure.
 
 ## How much history fits on screen
 
-The stock FT-991A shows **29 waterfall rows**. Hide the keys and keep the spectrum to see **74 rows** (2.55× the stock height). Full waterfall with the keys hidden reaches **103 rows** (3.55×).
+The stock waterfall shows **29 rows**. The largest layout temporarily hides the S-meter.
 
 | View | Bottom keys | Waterfall rows | Extra rows | Relative to stock |
 |---|---|---:|---:|---:|
 | Stock WATER FALL | Shown | 29 | — | 1.00× |
 | WATER FALL | Shown | 39 | +10 | **1.34×** |
 | WATER FALL | Hidden | 74 | +45 | **2.55×** |
+| WATER FALL | Keys and S-meter hidden | 122 | +93 | **4.21×** |
 | F.WATER FALL | Shown | 68 | +39 | **2.34×** |
 | F.WATER FALL | Hidden | 103 | +74 | **3.55×** |
+| F.WATER FALL | Keys and S-meter hidden | 151 | +122 | **5.21×** |
 
 The comparison counts visible waterfall rows only. It excludes the spectrum trace. The measurement rate stays the same.
 
 ## Using Black Cat
 
-The examples below are **320 × 240 screen captures from the emulator** running the release image with a simulated signal. The photograph at the top shows the physical radio.
+These emulator captures use a simulated signal. The controls and largest layouts show R5.3. The other captures illustrate features carried over from R4.
 
 ### 1. Choose what appears above the waterfall
 
@@ -69,18 +84,37 @@ Open **MENU → 115 · SCP DISPLAY MODE**. Select **WATER FALL** using the norma
 
 **F.WATER FALL** is a local variation of WATER FALL. It does not appear as a third choice when turning the dial. The original **SPECTRUM** mode remains available.
 
-### 2. Hide or restore the bottom keys
+### 2. Choose the height
 
-Tap anywhere **inside the waterfall**, including its edges. Tap the waterfall again to bring the four keys back. In the combined view, the spectrum trace above the waterfall stays outside the touch area.
+Tap anywhere across the waterfall. In **WATER FALL** you can also tap the spectrum above it. Both views follow the same cycle.
+
+**Keys visible → keys hidden → keys and S-meter hidden → keys visible.**
 
 | WATER FALL · keys hidden | F.WATER FALL · keys hidden |
 |---|---|
 | ![Spectrum retained above 74 rows of waterfall](screens/combined.png) | ![103 rows of waterfall extending to the bottom edge](screens/full.png) |
 | 29 spectrum rows + **74 waterfall rows** | **103 waterfall rows** |
 
-For repeated toggles, tap near the middle of the coloured band, away from the bottom edge. Once the keys reappear, tapping their position activates the corresponding key. The extra rows show more history at the existing acquisition rate. The experimental speed selector was removed because it did not produce more independent measurements.
+| With spectrum · 122 waterfall rows | Waterfall only · 151 rows |
+|---|---|
+| ![Largest combined view](screens/r53-combined.png) | ![Largest waterfall view](screens/r53-full.png) |
 
-### 3. Switch the main VFO font
+For repeated taps, aim near the middle. Once the keys reappear, tapping a key activates its function. Opening a stock menu restores normal height. The standalone **SPECTRUM** mode ignores waterfall gestures.
+
+### 3. Adjust the signal display
+
+Press and hold the waterfall or the spectrum above it for about **0.6 seconds**. Repeat to close the panel. Tap a control to select it. It stays visibly pressed. Tap the on-screen **−** and **+** keys to adjust, or hold either key to repeat. The **MULTI** knob keeps its normal radio function.
+
+| WF REF · display level | WF GRID · waterfall saturation |
+|---|---|
+| ![WF REF at the bottom of its range](screens/r53-ref.png) | ![WF GRID at the default setting of 8](screens/r53-grid.png) |
+
+- **WF REF** shifts the spectrum and waterfall display level from **−20.0 to +20.0** in **0.5** steps. Negative values darken the background. Positive values brighten it. Tap the selected **WF REF** again to reset to **0.0**. The scale uses relative units without dB calibration. It leaves receiver gain and AGC unchanged and cannot correct front-end overload.
+- **WF GRID** affects only waterfall colour. Lowering it from **8** toward **1** makes weak signals brighter and colours saturate sooner. Hold **WF GRID** to restore **8**.
+
+Changes apply to new rows. Existing history retains its colours.
+
+### 4. Switch the main VFO font
 
 Tap the **large frequency digits**. Tap again to restore the previous font. Both examples show 145.840 MHz with the same signal.
 
@@ -88,14 +122,7 @@ Tap the **large frequency digits**. Tap again to restore the previous font. Both
 |---|---|
 | ![Angular main VFO digits](screens/combined-keys.png) | ![Original rounded digits after a tap](screens/classic.png) |
 
-The font, full-waterfall choice and hidden keys are temporary. After a restart, the new font and keys return. If the radio supplies WATER FALL, the display starts in combined view.
-
-### 4. Read the markers and check the version
-
-| Split frequencies | Startup |
-|---|---|
-| ![Green RX on the left and red TX on the right](screens/split.png) | ![YAESU boot image with Black Cat v1.0 R4 by R3NB at top right](screens/boot.png) |
-| Green **R** marks receive. Red **T** marks transmit. Both lines reach the bottom of the visible history. | The version and author appear in the upper-right corner of the YAESU splash and disappear with it. |
+The font, full-waterfall choice, height, WF REF and WF GRID are temporary. After a restart, the new font and keys return. If the radio supplies WATER FALL, the display starts in combined view.
 
 ## Checks before the first writes
 
@@ -103,9 +130,9 @@ The font, full-waterfall choice and hidden keys are temporary. After a restart, 
 - **Before the first modified image**, we reinstalled the factory version, confirmed startup, compared settings and checked the transferred data against the source file. We tested build reproducibility, the scope of the modifications, scrolling and palettes.
 - **Before releasing Black Cat**, we tested mode transitions, touches at the waterfall edges, repeated taps, font switching and removal of the version label after startup.
 
-The updater reported success for the final release. The transmitted data matched the selected image. Testing covered one radio. We did not independently read back flash memory or test recovery from damaged firmware.
+**R5.3 ran on the author’s FT-991A.** The updater reported success for the final release. The transmitted data matched the selected image. Testing covered one radio. We did not independently read back flash memory or test recovery from damaged firmware.
 
-## Technical documentation
+## Technical documentation · R4
 
 | Document | What it covers |
 |---|---|
