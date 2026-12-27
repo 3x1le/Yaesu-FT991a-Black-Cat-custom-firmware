@@ -17,7 +17,7 @@
 - **FREE and FIX** let you choose whether the cursor or the frequency scale stays put as you tune.
 - **NORMAL and FAST** control the rate of new measurements. The waterfall now uses 64 colours.
 - **MULTI** adjusts the selected WF REF or WF GRID setting. Display settings survive a power cycle.
-- **Four RX and TX marker styles** include passband shading. A simulated TX trace is available during transmission.
+- **Four RX and TX marker styles** include passband shading.
 - **CW DCD** is an experimental Morse decoder with a live graph and text. [Help test it on the air](#cw-dcd).
 
 [![Watch the earlier Black Cat waterfall demo](https://i.ytimg.com/vi/sX5F8vswQIk/maxresdefault.jpg)](https://www.youtube.com/watch?v=sX5F8vswQIk)
@@ -136,7 +136,6 @@ I received readable text at up to **40 WPM** from a test generator on the R7.9 p
 
 - Switching waterfall views may leave a temporary copy of the spectrum trace. It scrolls off with the history.
 - Changing span, transmitting or tuning via CAT can cancel FIX. With CLAR active, check whether the receive frequency matches the VFO.
-- **The TX waterfall is a simulation.** It runs automatically. With ALC or PO selected, intensity follows the meter input. Other meter selections use a fixed intensity. Position and width are approximate. Do not use the trace to assess occupied bandwidth, distortion or harmonics. RX history is kept separately.
 - Hardware testing of the prototypes covered one FT-991A. Emulator checks on this build covered both speeds, FIX, MULTI, marker styles, saved settings, return to receive, decoding and short taps. More reports from other radios are welcome.
 
 ## Development philosophy
