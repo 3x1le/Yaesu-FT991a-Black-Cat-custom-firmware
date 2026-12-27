@@ -4,6 +4,10 @@
 
 **Black Cat 2.0 exp** is experimental firmware for the Yaesu FT-991A by R3NB. Tune across nearby signals while the waterfall stays in place, adjust the background with the MULTI knob and read CW on the radio.
 
+[![▶ Watch the Black Cat 2.0 exp demo on YouTube](screens/exp-video-en.png)](https://www.youtube.com/watch?v=xSyH_vOo4ho)
+
+**[▶ Watch the Black Cat 2.0 exp demo on YouTube](https://www.youtube.com/watch?v=xSyH_vOo4ho)**
+
 > [!WARNING]
 > **Install and use at your own risk.** Yaesu did not develop or endorse Black Cat. I took the same risk when I tested it on my FT-991A. Version 2.0 exp changes **both MAIN and TFT**. A failed update can disable the display or the radio. USB recovery is not guaranteed. Repair may require opening the radio.
 
@@ -19,8 +23,6 @@
 - **MULTI** adjusts the selected WF REF or WF GRID setting. Display settings survive a power cycle.
 - **Four RX and TX marker styles** include passband shading.
 - **CW DCD** is an experimental Morse decoder with a live graph and text. [Help test it on the air](#cw-dcd).
-
-[![Watch the earlier Black Cat waterfall demo](https://i.ytimg.com/vi/sX5F8vswQIk/maxresdefault.jpg)](https://www.youtube.com/watch?v=sX5F8vswQIk)
 
 **[Watch the R5.2 demo](https://www.youtube.com/watch?v=sX5F8vswQIk)** · English · 5:16
 
