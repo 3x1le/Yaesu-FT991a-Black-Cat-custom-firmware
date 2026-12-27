@@ -1,4 +1,4 @@
-# Documentation, reviewed images and approved TFT images
+# Documentation, reviewed images and firmware packages
 /*
 !/.gitignore
 !/README.md
@@ -16,3 +16,11 @@
 /firmware/*
 !/firmware/Black-Cat-v1.0-R4-TFT-V0200.bin
 !/firmware/Black-Cat-v1.0-R5.3-TFT-V0200.bin
+# Package for the 2.0 exp review
+!/.gitattributes
+!/LICENSE.md
+!/firmware/2.0-exp/
+/firmware/2.0-exp/*
+!/firmware/2.0-exp/AH067_V0207.SFL
+!/firmware/2.0-exp/Black-Cat-v2.0-exp-TFT-V0200.bin
+!/firmware/2.0-exp/SHA256SUMS.txt
