@@ -134,10 +134,21 @@ I received readable text at up to **40 WPM** from a test generator on the R7.9 p
 
 **Please help test the decoder on the air.** Reports on weak signals, fading and nearby stations are especially useful. [Open an issue](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/new) with speed, filter width, AGC, approximate signal level, expected text and actual output. A short clip showing SCP, THR and KEY helps. Please also tell me whether CLEAR and EXIT respond on the first tap.
 
-## Known limitations
+## Known issues in 2.0 exp
+
+I observed these four issues while testing my FT-991A on the air. **Keeping FIX active across PTT is my first priority.**
+
+| Feature | What happens | GitHub |
+|---|---|---|
+| FIX | Pressing PTT can switch the waterfall from FIX to FREE. | [#2](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/2) |
+| Passband markers | The shaded passband can appear offset from the signal in the new marker styles. | [#3](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/3) |
+| CW decoder | At higher sending speeds, the decoder can misread characters. | [#4](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/4) |
+| Marker settings | The radio forgets the selected marker style after a power cycle. | [#5](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/5) |
+
+### Other limitations
 
 - Switching waterfall views may leave a temporary copy of the spectrum trace. It scrolls off with the history.
-- Changing span, transmitting or tuning via CAT can cancel FIX. With CLAR active, check whether the receive frequency matches the VFO.
+- Changing the span or tuning via CAT can also cancel FIX. With CLAR active, check whether the receive frequency matches the VFO.
 - Hardware testing of the prototypes covered one FT-991A. Emulator checks on this build covered both speeds, FIX, MULTI, marker styles, saved settings, return to receive, decoding and short taps. More reports from other radios are welcome.
 
 ## Development philosophy
