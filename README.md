@@ -111,7 +111,12 @@ When choosing what to work on next, I ask how often other FT-991A owners encount
 
 I treat Black Cat as a finished product. Every feature needs a clear place in the interface. If you already know the factory panel, the labels, colours, gestures and knob behaviour should feel familiar. That’s why I follow Yaesu’s conventions and keep visual distractions to a minimum.
 
-## Further development
+## Future plans
+
+I have two goals for the CW decoder.
+
+- **Move CW decoding to the radio’s DSP** to work directly with the received signal and improve recognition of weak or fading signals.
+- **Add manual control of decoding thresholds** so you can fine-tune the decoder when background noise or nearby stations cause false characters.
 
 I’m about **80%** happy with Black Cat. I’ll keep working until I’m fully satisfied or I reach the limits of the hardware. **I plan to make 3.0 the final version for the FT-991A.** After that I’ll move on to another transceiver, a portable radio.
 
