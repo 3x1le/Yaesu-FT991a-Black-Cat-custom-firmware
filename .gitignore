@@ -24,3 +24,10 @@
 !/firmware/2.0-exp/AH067_V0207.SFL
 !/firmware/2.0-exp/Black-Cat-v2.0-exp-TFT-V0200.bin
 !/firmware/2.0-exp/SHA256SUMS.txt
+
+!/media/SWR-GR-SEMI-VFO-full.gif
+!/firmware/2.1-exp/
+/firmware/2.1-exp/*
+!/firmware/2.1-exp/AH067_V0207.SFL
+!/firmware/2.1-exp/Black-Cat-v2.1-exp-TFT-V0200.bin
+!/firmware/2.1-exp/SHA256SUMS.txt

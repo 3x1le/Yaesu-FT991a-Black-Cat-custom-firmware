@@ -1,3 +1,5 @@
 *.SFL binary
 *.bin binary
 *.png binary
+
+*.gif binary
