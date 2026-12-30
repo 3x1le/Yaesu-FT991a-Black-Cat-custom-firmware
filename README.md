@@ -17,7 +17,7 @@
 
 **[Download Black Cat 2.1 exp · MAIN + TFT + SHA-256 (ZIP)](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/releases/download/v2.1-exp/Black-Cat-2.1-exp.zip)**
 
-This 21-point build has been tested only in the emulator. Earlier prototypes were tested on one FT-991A. Install the matched pair even if your current display already says 2.1 exp. Earlier 18-point builds use a different protocol.
+I personally tested **Black Cat 2.1 exp with the 21-point SWR graph** on my FT-991A, along with every earlier build I received for testing. Install the matched pair even if your current display already says 2.1 exp. Earlier 18-point builds use a different protocol.
 
 **FT-991A only.** Upgrading to 2.1 exp, including from 2.0 exp, requires both files from [the same package](firmware/2.1-exp/). Leave DSP and C4FM unchanged.
 
@@ -94,8 +94,8 @@ I received readable text at up to **40 WPM** from a test generator on the R7.9 p
 
 | Report | Status in 2.1 exp |
 |---|---|
-| [#2](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/2) PTT cancelled FIX at the span boundaries | Fixed in MAIN. Emulator checks include FM. On-radio confirmation pending. |
-| [#3](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/3) Passband shading was offset from the signal | Aligned with the stock marker. Live signal checks pending. |
+| [#2](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/2) PTT cancelled FIX at the span boundaries | Fixed in MAIN. Regression tests cover FM at both span boundaries. |
+| [#3](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/3) Passband shading was offset from the signal | Aligned with the stock marker. |
 | [#4](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/4) CW errors at higher speeds | Still open. Examples are welcome. |
 | [#5](https://github.com/3x1le/Yaesu-FT991a-Black-Cat-custom-firmware/issues/5) Marker style was lost on power-off | Save and restore implemented. Please check after a full power cycle. |
 | VFO and waterfall panels interfered with each other | Fixed. Direct switching and release of MULTI verified in the emulator. |
