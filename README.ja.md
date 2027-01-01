@@ -32,7 +32,7 @@ GitHub Issues は一般に公開されます。製造番号、住所、メール
 
 # Black Cat 2.1 exp · Yaesu FT-991A
 
-[English](README.md) · [Русский](README.ru.md) · **日本語**　|　[ウォーターフォール](#ウォーターフォール) · [CW デコーダー](#cw-dcd) · [既知の問題](#issues)
+[English](README.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md) · **日本語**　|　[ウォーターフォール](#ウォーターフォール) · [CW デコーダー](#cw-dcd) · [既知の問題](#issues)
 
 以下は、私が手元の海外向け FT-991A で動作を確認した **Black Cat 2.1 exp** の紹介です。ウォーターフォールは最大 **151 行**。プリアンプ使用時の背景の明るさを MULTI で調整できます。実験段階の CW デコーダーと、周波数ごとの SWR を確認できるグラフも搭載しました。
 

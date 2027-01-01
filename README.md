@@ -1,6 +1,6 @@
 # Black Cat 2.1 exp · Yaesu FT-991A
 
-**English** · [Русский](README.ru.md) · [日本語](README.ja.md)　|　[Waterfall](#waterfall) · [Download and installation](#installation) · [Display reference](docs/interface.md) · [Research](docs/research.md) · [Validation](docs/validation.md)
+**English** · [Русский](README.ru.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)　|　[Waterfall](#waterfall) · [Download and installation](#installation) · [Display reference](docs/interface.md) · [Research](docs/research.md) · [Validation](docs/validation.md)
 
 **Black Cat** by R3NB brings up to **151 rows** of waterfall history to the Yaesu FT-991A. Use MULTI to bring out weak traces and read Morse on the radio with the experimental CW decoder.
 

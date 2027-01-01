@@ -1,6 +1,6 @@
 # Black Cat 2.1 exp · Yaesu FT-991A
 
-[English](README.md) · **Русский** · [日本語](README.ja.md)　|　[Водопад](#водопад) · [Скачать и установить](#установка) · [Устройство экрана](docs/interface.ru.md) · [Исследования](docs/research.ru.md) · [Проверки](docs/validation.ru.md)
+[English](README.md) · **Русский** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)　|　[Водопад](#водопад) · [Скачать и установить](#установка) · [Устройство экрана](docs/interface.ru.md) · [Исследования](docs/research.ru.md) · [Проверки](docs/validation.ru.md)
 
 **Black Cat** от R3NB расширяет возможности Yaesu FT-991A. Водопад показывает до **151 строки**, ручка MULTI управляет отображением слабых сигналов, а экспериментальный декодер CW выводит текст прямо на экран.
 
